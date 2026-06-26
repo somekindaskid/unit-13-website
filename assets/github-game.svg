@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#f1efe9"/>
+  <rect x="24" y="20" width="352" height="200" rx="8" fill="#111" stroke="#333"/>
+  <rect x="40" y="36" width="80" height="12" rx="2" fill="#f26522"/>
+  <text x="200" y="100" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#fff">PYTHON GAME</text>
+  <rect x="140" y="120" width="120" height="36" rx="6" fill="#7ab800"/>
+  <text x="200" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#fff">Start</text>
+  <rect x="160" y="168" width="80" height="8" rx="2" fill="#444"/>
+  <rect x="170" y="182" width="60" height="8" rx="2" fill="#444"/>
+  <circle cx="80" cy="180" r="16" fill="#ffc20e" opacity="0.8"/>
+  <circle cx="320" cy="60" r="12" fill="#f26522" opacity="0.6"/>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b6b6b">My Python game — menu</text>
+</svg>

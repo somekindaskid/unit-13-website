@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#f1efe9"/>
+  <rect x="24" y="20" width="352" height="200" rx="8" fill="#111" stroke="#333"/>
+  <rect x="40" y="36" width="60" height="10" rx="2" fill="#7ab800"/>
+  <text x="200" y="90" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#fff">UNIT 12 GAME</text>
+  <text x="200" y="110" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#888">Ages 7+</text>
+  <rect x="140" y="130" width="120" height="36" rx="6" fill="#f26522"/>
+  <text x="200" y="153" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#fff">Play</text>
+  <rect x="160" y="178" width="80" height="6" rx="2" fill="#444"/>
+  <rect x="170" y="190" width="60" height="6" rx="2" fill="#444"/>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b6b6b">Unit 12 — game start</text>
+</svg>

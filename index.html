@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joshua Duncan — Digital Portfolio</title>
+  <meta name="description" content="Digital portfolio of Joshua Duncan, a BTEC IT student showcasing skills, projects and work." />
+  <link rel="icon" href="assets/logo.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add('spa')</script>
+  <script>
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('portfolio-a11y') || '{}')
+        var h = document.documentElement
+        if (s.dark) h.classList.add('a11y-dark')
+        if (s.bigText) h.classList.add('a11y-big-text')
+        if (s.bold) h.classList.add('a11y-bold')
+        if (s.noMotion) h.classList.add('a11y-no-motion')
+      } catch (e) {}
+    })()
+  </script>
+</head>
+<body>
+  <canvas id="fx" class="fx-layer" aria-hidden="true"></canvas>
+
+  <div class="site-top">
+    <div class="a11y-bar" role="region" aria-label="Accessibility settings">
+      <div class="container a11y-bar-inner">
+        <span class="a11y-bar-title">Accessibility</span>
+        <div class="a11y-options">
+          <label class="a11y-option">
+            <input type="checkbox" id="a11yDark" />
+            <span>Dark mode</span>
+          </label>
+          <label class="a11y-option">
+            <input type="checkbox" id="a11yBigText" />
+            <span>Big text</span>
+          </label>
+          <label class="a11y-option">
+            <input type="checkbox" id="a11yBold" />
+            <span>Bold text</span>
+          </label>
+          <label class="a11y-option">
+            <input type="checkbox" id="a11yNoMotion" />
+            <span>Remove animations</span>
+          </label>
+        </div>
+        <button type="button" class="btn a11y-reset" id="a11yReset">Reset</button>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#/" data-route="home">
+          <img src="assets/logo.svg" alt="Joshua Duncan logo" />
+          Joshua Duncan
+        </a>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a class="active" href="#/" data-route="home">Home</a></li>
+            <li><a href="#/about" data-route="about">About</a></li>
+            <li><a href="#/skills" data-route="skills">Skills</a></li>
+            <li><a href="#/projects" data-route="projects">Projects</a></li>
+            <li><a href="#/college-work" data-route="college-work">College work</a></li>
+            <li><a href="#/units" data-route="units">Units</a></li>
+            <li><a href="#/education" data-route="education">Education</a></li>
+            <li><a href="#/experience" data-route="experience">Experience</a></li>
+            <li><a href="#/contact" data-route="contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <main id="view">
+    <section class="route active" data-route="home" aria-label="Home">
+      <div class="container">
+        <section class="page-intro">
+          <h1>Joshua Duncan</h1>
+          <p class="lead">IT student building websites and small applications. This portfolio brings together my skills, college work, personal projects and experience in one place.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#/projects" data-route="projects">View projects</a>
+            <a class="btn" href="#/contact" data-route="contact">Get in touch</a>
+          </div>
+        </section>
+        <section>
+          <h2>What you'll find here</h2>
+          <div class="grid grid-3">
+            <article class="card">
+              <h3>About me</h3>
+              <p>A short introduction to who I am, what I'm studying and what I enjoy building.</p>
+              <p class="meta"><a href="#/about" data-route="about">Read more →</a></p>
+            </article>
+            <article class="card">
+              <h3>Skills</h3>
+              <p>The technical and soft skills I've developed through my course and personal projects.</p>
+              <p class="meta"><a href="#/skills" data-route="skills">See skills →</a></p>
+            </article>
+            <article class="card">
+              <h3>Projects</h3>
+              <p>Personal GitHub projects and college coursework with context pages explaining each one.</p>
+              <p class="meta"><a href="#/projects" data-route="projects">GitHub projects →</a> · <a href="#/college-work" data-route="college-work">College work →</a></p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="route" data-route="about" aria-label="About">
+      <div class="container">
+        <section class="page-intro">
+          <h1>About me</h1>
+          <p class="lead">A short introduction to who I am and what I'm working towards.</p>
+        </section>
+        <section class="profile">
+          <img class="avatar" src="assets/avatar.jpg" alt="Portrait of Joshua Duncan" />
+          <div>
+            <p>I'm Joshua Duncan, a Level 2 BTEC Information Technology student. I'm interested in web development and design, and I enjoy turning an idea into something people can actually use in a browser.</p>
+            <p>Through my course I've learned to plan projects properly — researching the audience, sketching designs, mapping out structure, and testing the result against clear requirements. This portfolio is an example of that process from start to finish.</p>
+            <p>Outside of class I build small practice projects to improve my HTML, CSS and JavaScript, and I like keeping my work tidy, accessible and easy to maintain.</p>
+          </div>
+        </section>
+        <section>
+          <h2>Quick facts</h2>
+          <ul class="clean-list">
+            <li><strong>Studying</strong><div class="meta">BTEC Level 2 Information Technology</div></li>
+            <li><strong>Focus</strong><div class="meta">Front-end web development and UI design</div></li>
+            <li><strong>Goal</strong><div class="meta">Progress into a web development or IT apprenticeship/degree</div></li>
+            <li><strong>Location</strong><div class="meta">United Kingdom</div></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="route" data-route="skills" aria-label="Skills">
+      <div class="container">
+        <section class="page-intro">
+          <h1>Skills</h1>
+          <p class="lead">The technical and personal skills I've built through my course and practice projects.</p>
+        </section>
+        <section>
+          <h2>Technical skills</h2>
+          <div class="skill">
+            <div class="skill-head"><span>HTML</span><span class="meta">Confident</span></div>
+            <div class="bar"><span style="width:85%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>CSS</span><span class="meta">Confident</span></div>
+            <div class="bar"><span style="width:80%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>JavaScript</span><span class="meta">Working</span></div>
+            <div class="bar"><span style="width:60%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>UI / wireframing</span><span class="meta">Working</span></div>
+            <div class="bar"><span style="width:65%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Version control (Git)</span><span class="meta">Learning</span></div>
+            <div class="bar"><span style="width:45%"></span></div>
+          </div>
+        </section>
+        <section>
+          <h2>Personal skills</h2>
+          <div class="grid grid-3">
+            <article class="card"><h3>Planning</h3><p>Breaking a project into tasks with realistic deadlines.</p></article>
+            <article class="card"><h3>Attention to detail</h3><p>Checking work against clear requirements before calling it done.</p></article>
+            <article class="card"><h3>Communication</h3><p>Gathering feedback and explaining design choices clearly.</p></article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="route" data-route="projects" aria-label="Projects">
+      <div class="container">
+        <section class="page-intro">
+          <h1>Projects</h1>
+          <p class="lead">Personal projects from my <a href="https://github.com/somekindaskid" target="_blank" rel="noopener noreferrer">GitHub</a> — things I build at home, not college coursework.</p>
+        </section>
+        <section class="grid grid-3">
+          <article class="card">
+            <div class="rollover" tabindex="0" aria-label="Anti-website debugging — hover to see alternate view">
+              <img class="rollover-default" src="assets/github-privacy.svg" alt="Anti-website debugging project preview" />
+              <img class="rollover-hover" src="assets/github-privacy-hover.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3><a href="https://github.com/somekindaskid/Anti-website-debugging" target="_blank" rel="noopener noreferrer">Anti-website debugging</a></h3>
+            <p>A privacy proof-of-concept that checks if the browser tab is focused. If the user tabs away, the page unloads. The repo includes two different approaches.</p>
+            <p class="meta">HTML · JavaScript · <a href="#/project-privacy" data-route="project-privacy">Read context →</a> · <a href="https://github.com/somekindaskid/Anti-website-debugging" target="_blank" rel="noopener noreferrer">GitHub →</a></p>
+          </article>
+          <article class="card">
+            <div class="rollover" tabindex="0" aria-label="GitHub repository explorer — hover to see alternate view">
+              <img class="rollover-default" src="assets/github-explorer.svg" alt="GitHub repository explorer preview" />
+              <img class="rollover-hover" src="assets/github-explorer-hover.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3><a href="https://github.com/somekindaskid/Github-repository-with-token" target="_blank" rel="noopener noreferrer">GitHub repository explorer</a></h3>
+            <p>A small tool that uses a GitHub token to look through a user's repositories and display what it finds.</p>
+            <p class="meta">HTML · JavaScript · <a href="#/project-github-explorer" data-route="project-github-explorer">Read context →</a> · <a href="https://github.com/somekindaskid/Github-repository-with-token" target="_blank" rel="noopener noreferrer">GitHub →</a></p>
+          </article>
+          <article class="card">
+            <div class="rollover" tabindex="0" aria-label="My Python game — hover to see alternate view">
+              <img class="rollover-default" src="assets/github-game.svg" alt="My Python game preview" />
+              <img class="rollover-hover" src="assets/github-game-hover.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3><a href="https://github.com/somekindaskid/My-python-game" target="_blank" rel="noopener noreferrer">My Python game</a></h3>
+            <p>A Python game I have iterated on over time. Older versions stay public on GitHub so I can compare changes and see how the code improved.</p>
+            <p class="meta">Python · <a href="#/project-python-game" data-route="project-python-game">Read context →</a> · <a href="https://github.com/somekindaskid/My-python-game" target="_blank" rel="noopener noreferrer">GitHub →</a></p>
+          </article>
+        </section>
+      </div>
+    </section>
+
+    <section class="route" data-route="college-work" aria-label="College work">
+      <div class="container">
+        <section class="page-intro">
+          <h1>College work</h1>
+          <p class="lead">BTEC coursework from different units — each piece has a context page explaining the brief, what I built and why I included it in my portfolio.</p>
+        </section>
+        <section class="grid grid-3">
+          <article class="card">
+            <div class="rollover" tabindex="0" aria-label="Unit 13 website project — hover to see alternate view">
+              <img class="rollover-default" src="assets/project-1.svg" alt="Unit 13 website development preview" />
+              <img class="rollover-hover" src="assets/project-1-hover.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3>Digital portfolio website</h3>
+            <p>Unit 13 website development — this portfolio site, planned with storyboards, built in HTML/CSS/JS and tested against a brief.</p>
+            <p class="meta">Unit 13 · HTML · CSS · JS · <a href="#/college-unit13" data-route="college-unit13">Read context →</a></p>
+          </article>
+          <article class="card">
+            <div class="rollover" tabindex="0" aria-label="Unit 14 interactive quiz — hover to see alternate view">
+              <img class="rollover-default" src="assets/project-2.svg" alt="Unit 14 interactive quiz preview" />
+              <img class="rollover-hover" src="assets/project-2-hover.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3>Interactive quiz</h3>
+            <p>Unit 14 computer games development — a browser quiz with score tracking and feedback after each answer.</p>
+            <p class="meta">Unit 14 · HTML · CSS · JS · <a href="#/college-unit14" data-route="college-unit14">Read context →</a></p>
+          </article>
+          <article class="card">
+            <div class="rollover" tabindex="0" aria-label="Unit 12 Python game — hover to see alternate view">
+              <img class="rollover-default" src="assets/project-3.svg" alt="Unit 12 Python game preview" />
+              <img class="rollover-hover" src="assets/project-3-hover.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3>Python game (Unit 12)</h3>
+            <p>Unit 12 game development — a Python game built for ages 7+, with versions tracked on GitHub as the code improved.</p>
+            <p class="meta">Unit 12 · Python · <a href="#/college-unit12" data-route="college-unit12">Read context →</a> · <a href="https://github.com/somekindaskid/Task-2-U12" target="_blank" rel="noopener noreferrer">GitHub →</a></p>
+          </article>
+        </section>
+      </div>
+    </section>
+
+    <section class="route" data-route="units" aria-label="Units">
+      <div class="container">
+        <section class="page-intro">
+          <h1>Units</h1>
+          <p class="lead">My BTEC Level 2 First in IT units, grouped by certificate. Each card links to the documentation for that unit.</p>
+        </section>
+        <section class="year">
+          <div class="year-head">
+            <h2>Core Certificate units</h2>
+            <span class="meta">240 GLH</span>
+          </div>
+          <div class="grid grid-3">
+            <article class="card unit">
+              <span class="unit-no">Unit 1</span>
+              <h3>The Online World</h3>
+              <p>Understand internet infrastructure and web services.</p>
+              <p class="meta">Exam unit · <span>Documentation link to be added</span></p>
+            </article>
+            <article class="card unit">
+              <span class="unit-no">Unit 2</span>
+              <h3>Technology Systems</h3>
+              <p>Explore how systems work together.</p>
+              <p class="meta">Exam unit · <span>Documentation link to be added</span></p>
+            </article>
+            <article class="card unit">
+              <span class="unit-no">Unit 6</span>
+              <h3>Creating Digital Graphics</h3>
+              <p>Design visuals using professional tools.</p>
+              <p class="meta"><span>Documentation link to be added</span></p>
+            </article>
+            <article class="card unit">
+              <span class="unit-no">Unit 12</span>
+              <h3>Software Development</h3>
+              <p>Build and test working software — "Cube Jump", a 2D Python/Pygame game with full development documentation.</p>
+              <p class="meta"><a href="https://github.com/somekindaskid/My-python-game" target="_blank" rel="noopener noreferrer">View documentation →</a></p>
+            </article>
+            <article class="card unit">
+              <span class="unit-no">Unit 21</span>
+              <h3>A Technology Business</h3>
+              <p>Learn how digital businesses are built and run.</p>
+              <p class="meta"><span>Documentation link to be added</span></p>
+            </article>
+          </div>
+        </section>
+        <section class="year">
+          <div class="year-head">
+            <h2>Additional units</h2>
+            <span class="meta">Extended Certificate</span>
+          </div>
+          <div class="grid grid-3">
+            <article class="card unit">
+              <span class="unit-no">Unit 7</span>
+              <h3>Creating Digital Video</h3>
+              <p>Plan, shoot and edit media projects.</p>
+              <p class="meta"><a href="https://www.youtube.com/watch?v=lFA-yTtUd4M" target="_blank" rel="noopener noreferrer">View documentation →</a></p>
+            </article>
+            <article class="card unit">
+              <span class="unit-no">Unit 13</span>
+              <h3>Website Development</h3>
+              <p>Build working sites using HTML and CSS — this portfolio is the evidence for this unit.</p>
+              <p class="meta"><a href="index.html">View documentation →</a></p>
+            </article>
+            <article class="card unit">
+              <span class="unit-no">Unit 25</span>
+              <h3>IT Work Experience</h3>
+              <p>Gain insights into tech workplaces through hands-on experience.</p>
+              <p class="meta"><a href="U25%20Assignment%201%20-resub%20(1).docx" target="_blank" rel="noopener noreferrer">View documentation →</a></p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="route" data-route="education" aria-label="Education">
+      <div class="container">
+        <section class="page-intro">
+          <h1>Education</h1>
+          <p class="lead">My qualifications and the studies I'm currently working through.</p>
+        </section>
+        <section>
+          <div class="timeline">
+            <div class="item">
+              <h3>BTEC Level 2 First in Information Technology</h3>
+              <div class="meta">College · 2024 – present</div>
+              <p>Studying units covering web development, project planning, IT systems and digital portfolios.</p>
+            </div>
+            <div class="item">
+              <h3>GCSEs</h3>
+              <div class="meta">Secondary school · completed</div>
+              <p>Including Mathematics, English and Computer Science.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="route" data-route="experience" aria-label="Experience">
+      <div class="container">
+        <section class="page-intro">
+          <h1>Experience</h1>
+          <p class="lead">Practical experience that's helped me build reliability, teamwork and communication.</p>
+        </section>
+        <section>
+          <div class="timeline">
+            <div class="item">
+              <h3>Course project work</h3>
+              <div class="meta">College · ongoing</div>
+              <p>Planning and building digital products to a brief, including this portfolio, working to deadlines and acting on feedback.</p>
+            </div>
+            <div class="item">
+              <h3>Part-time / weekend work</h3>
+              <div class="meta">Local employer</div>
+              <p>Customer-facing role developing time-keeping, responsibility and clear communication with the public.</p>
+            </div>
+            <div class="item">
+              <h3>Volunteering</h3>
+              <div class="meta">Community</div>
+              <p>Helping at local events, working as part of a team to get tasks done on time.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="route" data-route="project-privacy" aria-label="Anti-website debugging context">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="#/projects" data-route="projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Anti-website debugging</span>
+        </nav>
+        <section class="page-intro">
+          <h1>Anti-website debugging</h1>
+          <p class="lead">A home project that tries to stop people casually copying or inspecting a page by reacting when the tab loses focus.</p>
+          <div class="context-meta">
+            <span class="tag">Personal project</span>
+            <span class="tag">HTML</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <p class="actions">
+            <a class="btn btn-primary" href="https://github.com/somekindaskid/Anti-website-debugging" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a class="btn" href="#/projects" data-route="projects">Back to projects</a>
+          </p>
+        </section>
+        <article class="commentary">
+          <h2>What it is</h2>
+          <p>This repo tests a privacy-style idea: if the browser tab is not focused, the page unloads itself. It is a proof-of-concept, not something meant for every website, but it helped me think about how users interact with tabs and windows.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I built</h2>
+          <p>The repository includes two different ways to detect when the user tabs away or the window loses focus, then clears or unloads the content. I wrote it in plain HTML and JavaScript with no frameworks.</p>
+        </article>
+        <article class="commentary">
+          <h2>Why I made it</h2>
+          <p>I wanted to experiment with front-end behaviour around focus and visibility — similar ideas to the privacy protection project on my <a href="https://github.com/somekindaskid" target="_blank" rel="noopener noreferrer">GitHub profile</a>. It is the kind of odd tool I like building to see if an idea actually works.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I learned</h2>
+          <p>I got a better understanding of page visibility, event listeners and how brittle browser behaviour can be across different setups. It also pushed me to document the threat model properly instead of just copying code.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="route" data-route="project-github-explorer" aria-label="GitHub repository explorer context">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="#/projects" data-route="projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">GitHub repository explorer</span>
+        </nav>
+        <section class="page-intro">
+          <h1>GitHub repository explorer</h1>
+          <p class="lead">A small tool that connects to the GitHub API with a token and lets you browse through a user's repositories.</p>
+          <div class="context-meta">
+            <span class="tag">Personal project</span>
+            <span class="tag">HTML</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <p class="actions">
+            <a class="btn btn-primary" href="https://github.com/somekindaskid/Github-repository-with-token" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a class="btn" href="#/projects" data-route="projects">Back to projects</a>
+          </p>
+        </section>
+        <article class="commentary">
+          <h2>What it is</h2>
+          <p>This project reads repository data from GitHub using a personal access token. It is useful for quickly seeing what repos a user has without clicking through the site manually.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I built</h2>
+          <p>A front-end page that takes token input, calls the GitHub API and displays repository information. It helped me practise working with APIs, handling responses and showing errors when a token is missing or invalid.</p>
+        </article>
+        <article class="commentary">
+          <h2>Why I made it</h2>
+          <p>I use GitHub a lot and wanted a simpler way to explore repos during testing. It is pinned on my profile because it is one of the tools I actually go back to.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I learned</h2>
+          <p>I learned how authenticated API requests work, why you should never hard-code tokens, and how to structure a small tool so it is easy to extend later.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="route" data-route="project-python-game" aria-label="My Python game context">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="#/projects" data-route="projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">My Python game</span>
+        </nav>
+        <section class="page-intro">
+          <h1>My Python game</h1>
+          <p class="lead">A Python game I have kept on GitHub with older versions public so I can track how the project changed over time.</p>
+          <div class="context-meta">
+            <span class="tag">Personal project</span>
+            <span class="tag">Python</span>
+          </div>
+          <p class="actions">
+            <a class="btn btn-primary" href="https://github.com/somekindaskid/My-python-game" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a class="btn" href="#/projects" data-route="projects">Back to projects</a>
+          </p>
+        </section>
+        <article class="commentary">
+          <h2>What it is</h2>
+          <p>This repository holds my Python game code across different versions. The README says to use it for reference only because older commits show how the game evolved.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I built</h2>
+          <p>A game written in Python that I have updated and reworked over time. Keeping versions on GitHub made it easier to compare what changed between attempts and recover ideas that worked better.</p>
+        </article>
+        <article class="commentary">
+          <h2>Why I made it</h2>
+          <p>I enjoy building games outside of college work. This one let me practise Python logic, fixing bugs and improving features without the pressure of a graded brief.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I learned</h2>
+          <p>Using GitHub for personal projects taught me how version history helps when you break something. It also showed me the difference between a quick prototype and something you can actually play through properly.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="route" data-route="college-unit13" aria-label="Unit 13 portfolio context">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="#/college-work" data-route="college-work">College work</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Digital portfolio website</span>
+        </nav>
+        <section class="page-intro">
+          <h1>Digital portfolio website</h1>
+          <p class="lead">Unit 13 — Website Development. This is the site you are viewing now.</p>
+          <div class="context-meta">
+            <span class="tag tag-unit">Unit 13 — Website Development</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <p class="actions"><a class="btn" href="#/college-work" data-route="college-work">Back to college work</a></p>
+        </section>
+        <article class="commentary">
+          <h2>Brief and purpose</h2>
+          <p>For Unit 13 I had to design and build a digital portfolio to a brief — research the audience, plan the pages, build at least eight linked pages and test the result. I chose to include college work, personal GitHub projects and accessibility settings because those match what tutors and employers need to see.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I built</h2>
+          <p>A single-page site with hash routing, nine main sections, context pages, a contact form, rollover previews and an accessibility bar. Separate HTML redirect files link everything together so the site meets the eight-page requirement.</p>
+        </article>
+        <article class="commentary">
+          <h2>Why I included it</h2>
+          <p>This is my strongest evidence for Unit 13 itself — it shows planning, building, testing and refining a real website. It also proves I can maintain consistent navigation, assets and commentaries across the whole product.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I learned</h2>
+          <p>I learned how to structure a larger site, write a test plan, gather feedback and improve accessibility. Using original SVG previews meant I did not need real screenshots for every preview, but I still optimised assets and listed them in my asset table.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="route" data-route="college-unit14" aria-label="Unit 14 quiz context">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="#/college-work" data-route="college-work">College work</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Interactive quiz</span>
+        </nav>
+        <section class="page-intro">
+          <h1>Interactive quiz</h1>
+          <p class="lead">Unit 14 — Computer Games Development. A browser quiz with scoring and feedback.</p>
+          <div class="context-meta">
+            <span class="tag tag-unit">Unit 14 — Computer Games Development</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <p class="actions"><a class="btn" href="#/college-work" data-route="college-work">Back to college work</a></p>
+        </section>
+        <article class="commentary">
+          <h2>Brief and purpose</h2>
+          <p>Unit 14 focused on interactive products. I built a short quiz that asks questions one at a time, updates the score and tells the user if they were right or wrong — the kind of simple game logic the unit expects.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I built</h2>
+          <p>HTML pages for the questions, CSS for layout and JavaScript to track answers, score and progress. The rollover preview on my portfolio card swaps from the question layout to the results layout so visitors can see both states without a photo.</p>
+        </article>
+        <article class="commentary">
+          <h2>Why I included it</h2>
+          <p>It shows I can build interactivity with JavaScript, not just static pages. That matters for games development and for the portfolio brief, which asks for interactive features like rollovers and forms.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I learned</h2>
+          <p>Managing state in JavaScript (current question, score, finished or not) and testing edge cases like empty answers. I also learned to explain my work clearly on a context page, which the mark scheme asks for.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="route" data-route="college-unit12" aria-label="Unit 12 game context">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="#/college-work" data-route="college-work">College work</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Python game (Unit 12)</span>
+        </nav>
+        <section class="page-intro">
+          <h1>Python game (Unit 12)</h1>
+          <p class="lead">Unit 12 — game development task. A Python game aimed at ages 7 and over.</p>
+          <div class="context-meta">
+            <span class="tag tag-unit">Unit 12 — Game development</span>
+            <span class="tag">Python</span>
+          </div>
+          <p class="actions">
+            <a class="btn btn-primary" href="https://github.com/somekindaskid/Task-2-U12" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a class="btn" href="#/college-work" data-route="college-work">Back to college work</a>
+          </p>
+        </section>
+        <article class="commentary">
+          <h2>Brief and purpose</h2>
+          <p>For Unit 12 Task 2 I had to make a game suitable for children aged 7+. I used Python and kept versions on GitHub so I could show how the game changed over time.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I built</h2>
+          <p>A playable Python game with simple rules, clear instructions and feedback for the player. The repo on GitHub includes my task work and earlier versions for reference.</p>
+        </article>
+        <article class="commentary">
+          <h2>Why I included it</h2>
+          <p>It is evidence from a different BTEC unit (games/Python), not web design. The brief asks for work from other units like games or spreadsheets — this covers the games side of that requirement.</p>
+        </article>
+        <article class="commentary">
+          <h2>What I learned</h2>
+          <p>Breaking a game into smaller steps, testing with other people and using GitHub to track versions. It also helped me compare college work with the personal Python game on my GitHub profile.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="route" data-route="contact" aria-label="Contact">
+      <div class="container">
+        <section class="page-intro">
+          <h1>Contact</h1>
+          <p class="lead">Get in touch about projects, opportunities or questions.</p>
+        </section>
+        <div class="grid grid-2">
+          <section>
+            <h2>Send a message</h2>
+            <form onsubmit="event.preventDefault(); this.reset(); document.getElementById('formNote').hidden = false;">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Send message</button>
+              <p id="formNote" class="meta" hidden>Thanks — your message has been noted. (This demo form does not send email.)</p>
+            </form>
+          </section>
+          <section>
+            <h2>Details</h2>
+            <ul class="contact-list">
+              <li><span>Email</span> <a href="mailto:joshua.duncan@ada.ac.uk">joshua.duncan@ada.ac.uk</a></li>
+              <li><span>GitHub</span> <a href="https://github.com/somekindaskid" target="_blank" rel="noopener noreferrer">github.com/somekindaskid</a></li>
+              <li><span>Phone</span> <a href="tel:+447853166258">07853 166258</a></li>
+              <li><span>Location</span> United Kingdom</li>
+              <li><span>Course</span> BTEC Level 2 IT</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Joshua Duncan</span>
+      <span>Built for Unit 13 — Digital Portfolio</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var routes = ['home', 'about', 'skills', 'projects', 'project-privacy', 'project-github-explorer', 'project-python-game', 'college-work', 'college-unit13', 'college-unit14', 'college-unit12', 'units', 'education', 'experience', 'contact'];
+      var projectRoutes = ['projects', 'project-privacy', 'project-github-explorer', 'project-python-game'];
+      var collegeRoutes = ['college-work', 'college-unit13', 'college-unit14', 'college-unit12'];
+      var titles = {
+        home: 'Joshua Duncan — Digital Portfolio',
+        about: 'About — Joshua Duncan',
+        skills: 'Skills — Joshua Duncan',
+        projects: 'Projects — Joshua Duncan',
+        'project-privacy': 'Anti-website debugging — Joshua Duncan',
+        'project-github-explorer': 'GitHub repository explorer — Joshua Duncan',
+        'project-python-game': 'My Python game — Joshua Duncan',
+        'college-work': 'College work — Joshua Duncan',
+        'college-unit13': 'Unit 13 portfolio — Joshua Duncan',
+        'college-unit14': 'Unit 14 quiz — Joshua Duncan',
+        'college-unit12': 'Unit 12 game — Joshua Duncan',
+        units: 'Units — Joshua Duncan',
+        education: 'Education — Joshua Duncan',
+        experience: 'Experience — Joshua Duncan',
+        contact: 'Contact — Joshua Duncan'
+      };
+      var fx = document.getElementById('fx');
+      var ctx = fx.getContext('2d');
+      var colors = ['#f26522', '#111111', '#7ab800', '#ffc20e', '#f26522', '#7ab800'];
+
+      function motionOk() {
+        return !document.documentElement.classList.contains('a11y-no-motion') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      }
+
+      function resize() { fx.width = window.innerWidth; fx.height = window.innerHeight; }
+      resize();
+      window.addEventListener('resize', resize);
+
+      function clamp(v, a, b) { return v < a ? a : (v > b ? b : v); }
+      function ease(t) { return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
+
+      function wipe(swap) {
+        return new Promise(function (resolve) {
+          var cols = colors.length, stagger = 0.5, dur = 520, start = null, swapped = false;
+          function frame(t) {
+            if (start === null) start = t;
+            var e = (t - start) / dur;
+            var cover = e <= 1;
+            var p = cover ? e : e - 1;
+            ctx.clearRect(0, 0, fx.width, fx.height);
+            var w = fx.width / cols;
+            for (var i = 0; i < cols; i++) {
+              var local = clamp((p - (i / cols) * stagger) / (1 - stagger), 0, 1);
+              var eased = ease(local);
+              var h = (cover ? eased : 1 - eased) * fx.height;
+              ctx.fillStyle = colors[i];
+              ctx.fillRect(i * w, 0, w + 1, h);
+            }
+            if (e >= 1 && !swapped) { swapped = true; swap(); }
+            if (e >= 2) { ctx.clearRect(0, 0, fx.width, fx.height); resolve(); return; }
+            requestAnimationFrame(frame);
+          }
+          requestAnimationFrame(frame);
+        });
+      }
+
+      function getRoute() {
+        var h = location.hash.replace(/^#\/?/, '');
+        return routes.indexOf(h) > -1 ? h : 'home';
+      }
+
+      function isProjectRoute(route) {
+        return projectRoutes.indexOf(route) > -1;
+      }
+
+      function isCollegeRoute(route) {
+        return collegeRoutes.indexOf(route) > -1;
+      }
+
+      function apply(route) {
+        var sections = document.querySelectorAll('.route');
+        for (var i = 0; i < sections.length; i++) {
+          sections[i].classList.toggle('active', sections[i].getAttribute('data-route') === route);
+        }
+        var links = document.querySelectorAll('.nav-links a');
+        for (var j = 0; j < links.length; j++) {
+          var linkRoute = links[j].getAttribute('data-route');
+          var isActive = linkRoute === route
+            || (linkRoute === 'projects' && isProjectRoute(route))
+            || (linkRoute === 'college-work' && isCollegeRoute(route));
+          links[j].classList.toggle('active', isActive);
+        }
+        document.title = titles[route] || titles.home;
+        window.scrollTo(0, 0);
+      }
+
+      function render(animate) {
+        var route = getRoute();
+        if (animate && motionOk()) { wipe(function () { apply(route); }); }
+        else { apply(route); }
+      }
+
+      window.addEventListener('hashchange', function () { render(true); });
+      render(false);
+    })();
+
+    (function () {
+      var KEY = 'portfolio-a11y';
+      var html = document.documentElement;
+      var resetBtn = document.getElementById('a11yReset');
+      var fields = {
+        dark: document.getElementById('a11yDark'),
+        bigText: document.getElementById('a11yBigText'),
+        bold: document.getElementById('a11yBold'),
+        noMotion: document.getElementById('a11yNoMotion')
+      };
+
+      function loadSettings() {
+        try {
+          return JSON.parse(localStorage.getItem(KEY) || '{}');
+        } catch (e) {
+          return {};
+        }
+      }
+
+      function readSettings() {
+        return {
+          dark: !!fields.dark.checked,
+          bigText: !!fields.bigText.checked,
+          bold: !!fields.bold.checked,
+          noMotion: !!fields.noMotion.checked
+        };
+      }
+
+      function applySettings(settings) {
+        html.classList.toggle('a11y-dark', settings.dark);
+        html.classList.toggle('a11y-big-text', settings.bigText);
+        html.classList.toggle('a11y-bold', settings.bold);
+        html.classList.toggle('a11y-no-motion', settings.noMotion);
+        localStorage.setItem(KEY, JSON.stringify(settings));
+        window.dispatchEvent(new Event('a11ychange'));
+      }
+
+      function syncFields(settings) {
+        fields.dark.checked = !!settings.dark;
+        fields.bigText.checked = !!settings.bigText;
+        fields.bold.checked = !!settings.bold;
+        fields.noMotion.checked = !!settings.noMotion;
+      }
+
+      Object.keys(fields).forEach(function (key) {
+        fields[key].addEventListener('change', function () {
+          applySettings(readSettings());
+        });
+      });
+
+      resetBtn.addEventListener('click', function () {
+        syncFields({});
+        applySettings({ dark: false, bigText: false, bold: false, noMotion: false });
+      });
+
+      syncFields(loadSettings());
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#f1efe9"/>
+  <rect x="24" y="20" width="352" height="200" rx="8" fill="#fff" stroke="#e5e2da"/>
+  <rect x="40" y="36" width="80" height="12" rx="2" fill="#111"/>
+  <rect x="300" y="34" width="60" height="16" rx="8" fill="#f26522"/>
+  <rect x="308" y="38" width="44" height="8" rx="2" fill="#fff"/>
+  <rect x="40" y="60" width="120" height="8" rx="2" fill="#6b6b6b"/>
+  <rect x="40" y="88" width="320" height="56" rx="6" fill="#f1efe9" stroke="#e5e2da"/>
+  <text x="200" y="112" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#111">What is HTML used for?</text>
+  <rect x="56" y="128" width="130" height="24" rx="4" fill="#fff" stroke="#e5e2da"/>
+  <rect x="214" y="128" width="130" height="24" rx="4" fill="#fff" stroke="#e5e2da"/>
+  <rect x="64" y="136" width="90" height="8" rx="2" fill="#6b6b6b"/>
+  <rect x="222" y="136" width="90" height="8" rx="2" fill="#6b6b6b"/>
+  <rect x="40" y="160" width="80" height="28" rx="6" fill="#7ab800"/>
+  <rect x="48" y="170" width="64" height="8" rx="2" fill="#fff"/>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#6b6b6b">Unit 14 — quiz question</text>
+</svg>
